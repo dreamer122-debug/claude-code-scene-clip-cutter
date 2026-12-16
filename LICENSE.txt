@@ -1,0 +1,12 @@
+Scene Clip Cutter (free) - licence
+
+You may:
+- install and use the skill on your own machines, on unlimited footage, for yourself or for clients, commercially;
+- sell, license or publish the clips and videos you make with it (as far as your rights to the source footage allow);
+- modify the skill and scripts for your own workflow, and fork this repository on GitHub with this licence file kept in place.
+
+You may not:
+- sell the skill or the scripts (original or modified), alone or inside a bundle;
+- re-upload them elsewhere as your own download. Please share the link to this repository instead.
+
+The scripts are provided "as is", without warranty of any kind. They cut and re-encode copies and never change your source file, but keep a backup anyway. You are responsible for having the rights to the footage you process.
